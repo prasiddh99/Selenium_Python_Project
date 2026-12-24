@@ -40,7 +40,7 @@ https://www.demoblaze.com
 
 # Total Automated Test Cases
 
-50+ Automated Test Cases
+20+ Automated Test Cases
 
 ---
 
